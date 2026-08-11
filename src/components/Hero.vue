@@ -1,10 +1,11 @@
-<script></script>
+<script setup>
+import heroBg from '@/assets/images/herobg.png'
+</script>
 
 <template>
   <section id="home"
     class="min-h-screen bg-cover bg-center bg-no-repeat overflow-hidden relative"
-    style="background-image: url(&quot;/src/assets/images/herobg.png&quot;)"
-  >
+    :style="{ backgroundImage: `url(${heroBg})`}">
     <div class="absolute inset-0 bg-black/55"></div>
     <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 min-h-screen grid lg:grid-cols-2 grid-cols-1 items-center pt-36 lg:pt-24">
       <div>

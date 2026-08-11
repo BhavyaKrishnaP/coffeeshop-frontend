@@ -1,9 +1,9 @@
 <script setup>
 import { Envelope, LocationAlt, Phone } from '@boxicons/vue';
-
+import contactBg from '@/assets/images/cntimg.jpg'
 </script>
 <template>
-  <section id="contact" class="min-h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center px-6 lg:px-12 pt-28" style="background-image: url('/src/assets/images/cntimg.jpg');">
+  <section id="contact" class="min-h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center px-6 lg:px-12 pt-28" :style="{backgroundImage: `url(${contactBg})`}">
     <div class="bg-white/5 backdrop-blur-md rounded-2xl mx-auto max-w-3xl shadow-lg shadow-yellow-950 text-center p-10 mb-4">
         
             <img src="https://png.pngtree.com/png-vector/20240722/ourmid/pngtree-minimalist-coffee-cup-logo-graphic-png-image_13184069.png" class="w-24 h-24 mx-auto mb-6">
@@ -28,9 +28,7 @@ import { Envelope, LocationAlt, Phone } from '@boxicons/vue';
                     </div>
                     <p class="text-white/70 text-lg">brewhavencafe@gmail.com</p>
                 </div>
-                </div>
-                
-           
+                </div>       
     </div>   
   </section>
 </template>
